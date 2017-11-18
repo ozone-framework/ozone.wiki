@@ -1,2 +1,1 @@
-<?php
-echo "Ozone"
+# How to install
