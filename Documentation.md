@@ -1,1 +1,2 @@
-# How to install
+# #Usage
+> composer require ozone-framework/ozone
